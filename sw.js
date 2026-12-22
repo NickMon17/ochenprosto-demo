@@ -9,6 +9,8 @@ self.addEventListener('fetch', event => {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Очень просто · Нет соединения</title>
 <style>
+  html { -webkit-tap-highlight-color:transparent }
+  a:active { scale:.96; opacity:.8 }
   body { margin:0; min-height:100vh; display:grid; place-items:center; text-align:center;
     font:16px/1.45 system-ui,sans-serif; color:#1a1414 }
   main { padding:24px; max-width:340px }
